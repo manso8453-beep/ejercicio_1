@@ -1,0 +1,2 @@
+git checkout -b feature/alterno_ejercicio_1 
+crear rama alterna de trabajo
